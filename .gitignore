@@ -1,0 +1,30 @@
+# 数据库
+*.db
+*.db-journal
+seen_tweets.db
+
+# 日志
+*.log
+watcher.log
+push_log.jsonl
+last_push.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 临时文件
+smoke_test_v3.py
+truncation_dive.py
+*.bat
