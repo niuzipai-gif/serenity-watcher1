@@ -205,7 +205,7 @@ def translate_via_minimax(tweets: list) -> str:
                 "anthropic-version": "2023-06-01",
             },
             json={
-                "model": "MiniMax-M3",
+                "model": "MiniMax-M4",
                 "max_tokens": 4096,
                 "messages": [{"role": "user", "content": prompt}],
             },
